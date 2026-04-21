@@ -34,6 +34,22 @@ Space Blaster is an arcade-style shooter where the player controls a spaceship a
   
 ---
 
+# Screenshots
+
+<img width="494" height="870" alt="Screenshot 2026-04-21 094709" src="https://github.com/user-attachments/assets/a7550b13-fd5e-4e33-a809-31ac388b059c" />
+<img width="472" height="838" alt="Screenshot 2026-04-05 115849" src="https://github.com/user-attachments/assets/86044274-2884-40d4-b90a-26fc2a8a32f7" />
+
+
+#Gameplay
+
+
+
+https://github.com/user-attachments/assets/2ee4c5c3-6047-41ef-8282-df28fecdbbe7
+
+
+
+---
+
 ## 📂 Project Structure
 
 Assets/
